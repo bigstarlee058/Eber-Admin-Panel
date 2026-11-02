@@ -38,6 +38,3 @@ deleteRoutes.delete('/logindata/:id', async (req, res) => {
   });
   
   module.exports = deleteRoutes;
-
-
-
